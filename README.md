@@ -24,7 +24,6 @@ graduates dataset (`data/graduates.csv`, ~9,000 records) is loaded by default.
 - `app.py` — dataset-independent Streamlit application
 - `Presentation.pptx` — 10-slide presentation with Arabic speaker notes
 - `REPORT.md` — project report
-- `ORAL_QUESTIONS_AR.md` — expected discussion questions (Arabic)
 
 ## Run
 ```bash
@@ -32,6 +31,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 Then open the local URL Streamlit prints (usually http://localhost:8501).
+On Windows you can also double-click `run_app.bat` instead of typing the
+command (keep the black window open while using the app).
 
 ## Methodology notes
 - Preprocessing (median/mode imputation, one-hot encoding, StandardScaler) is
@@ -40,3 +41,4 @@ Then open the local URL Streamlit prints (usually http://localhost:8501).
   (company_type, job_role, salary) are excluded when predicting placement.
 - Salary is modelled on placed graduates only.
 - Train/test split 80/20 with random_state=42; stratified for classification.
+-
